@@ -86,3 +86,13 @@ Review the plan carefully before confirming. This removes the infrastructure man
 ## Learning Outcome
 
 Through this project, I practiced Terraform fundamentals, AWS S3 resource provisioning, infrastructure configuration, versioning, and public access security.
+## Project Screenshots
+
+### 1. Terraform Deployment Success
+![Terraform Apply Success](screenshots/terraform-apply-success.png)
+
+### 2. S3 Bucket Versioning Enabled
+![S3 Versioning Enabled](screenshots/s3-versioning-enabled.png)
+
+### 3. S3 Block Public Access
+![S3 Block Public Access](screenshots/s3-block-public-access.png)
